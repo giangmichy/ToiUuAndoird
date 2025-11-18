@@ -1,0 +1,436 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="#E1BEE7">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical">
+
+        <!-- Header -->
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="50dp"
+            android:text="Header"
+            android:textSize="18sp"
+            android:textColor="#2E7D32"
+            android:gravity="center_vertical"
+            android:paddingStart="16dp"
+            android:background="#B39DDB"/>
+
+        <!-- Item 1-10: Mỗi item có màu đỏ/nâu/cam -->
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="60dp"
+            android:orientation="horizontal"
+            android:background="#D32F2F">
+
+            <View
+                android:layout_width="60dp"
+                android:layout_height="match_parent"
+                android:background="#8B4513"/>
+
+            <LinearLayout
+                android:layout_width="0dp"
+                android:layout_height="match_parent"
+                android:layout_weight="1"
+                android:orientation="vertical"
+                android:background="#C2185B">
+
+                <TextView
+                    android:layout_width="match_parent"
+                    android:layout_height="30dp"
+                    android:text="Item 1"
+                    android:textColor="#FFFFFF"
+                    android:gravity="center_vertical"
+                    android:paddingStart="8dp"
+                    android:background="#E91E63"/>
+
+                <TextView
+                    android:layout_width="match_parent"
+                    android:layout_height="30dp"
+                    android:text="Description for Item 1"
+                    android:textSize="12sp"
+                    android:textColor="#DDDDDD"
+                    android:gravity="center_vertical"
+                    android:paddingStart="8dp"/>
+            </LinearLayout>
+
+            <View
+                android:layout_width="40dp"
+                android:layout_height="40dp"
+                android:layout_gravity="center_vertical"
+                android:layout_marginEnd="8dp"
+                android:background="#FF9800"/>
+        </LinearLayout>
+
+        <!-- Item 2 -->
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="60dp"
+            android:orientation="horizontal"
+            android:background="#D32F2F">
+            <View
+                android:layout_width="60dp"
+                android:layout_height="match_parent"
+                android:background="#8B4513"/>
+            <LinearLayout
+                android:layout_width="0dp"
+                android:layout_height="match_parent"
+                android:layout_weight="1"
+                android:orientation="vertical"
+                android:background="#C2185B">
+                <TextView
+                    android:layout_width="match_parent"
+                    android:layout_height="30dp"
+                    android:text="Item 2"
+                    android:textColor="#FFFFFF"
+                    android:gravity="center_vertical"
+                    android:paddingStart="8dp"
+                    android:background="#E91E63"/>
+                <TextView
+                    android:layout_width="match_parent"
+                    android:layout_height="30dp"
+                    android:text="Description for Item 2"
+                    android:textSize="12sp"
+                    android:textColor="#DDDDDD"
+                    android:gravity="center_vertical"
+                    android:paddingStart="8dp"/>
+            </LinearLayout>
+            <View
+                android:layout_width="40dp"
+                android:layout_height="40dp"
+                android:layout_gravity="center_vertical"
+                android:layout_marginEnd="8dp"
+                android:background="#FF9800"/>
+        </LinearLayout>
+
+        <!-- Item 3 -->
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="60dp"
+            android:orientation="horizontal"
+            android:background="#D32F2F">
+            <View
+                android:layout_width="60dp"
+                android:layout_height="match_parent"
+                android:background="#8B4513"/>
+            <LinearLayout
+                android:layout_width="0dp"
+                android:layout_height="match_parent"
+                android:layout_weight="1"
+                android:orientation="vertical"
+                android:background="#C2185B">
+                <TextView
+                    android:layout_width="match_parent"
+                    android:layout_height="30dp"
+                    android:text="Item 3"
+                    android:textColor="#FFFFFF"
+                    android:gravity="center_vertical"
+                    android:paddingStart="8dp"
+                    android:background="#E91E63"/>
+                <TextView
+                    android:layout_width="match_parent"
+                    android:layout_height="30dp"
+                    android:text="Description for Item 3"
+                    android:textSize="12sp"
+                    android:textColor="#DDDDDD"
+                    android:gravity="center_vertical"
+                    android:paddingStart="8dp"/>
+            </LinearLayout>
+            <View
+                android:layout_width="40dp"
+                android:layout_height="40dp"
+                android:layout_gravity="center_vertical"
+                android:layout_marginEnd="8dp"
+                android:background="#FF9800"/>
+        </LinearLayout>
+
+        <!-- Item 4 -->
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="60dp"
+            android:orientation="horizontal"
+            android:background="#D32F2F">
+            <View
+                android:layout_width="60dp"
+                android:layout_height="match_parent"
+                android:background="#8B4513"/>
+            <LinearLayout
+                android:layout_width="0dp"
+                android:layout_height="match_parent"
+                android:layout_weight="1"
+                android:orientation="vertical"
+                android:background="#C2185B">
+                <TextView
+                    android:layout_width="match_parent"
+                    android:layout_height="30dp"
+                    android:text="Item 4"
+                    android:textColor="#FFFFFF"
+                    android:gravity="center_vertical"
+                    android:paddingStart="8dp"
+                    android:background="#E91E63"/>
+                <TextView
+                    android:layout_width="match_parent"
+                    android:layout_height="30dp"
+                    android:text="Description for Item 4"
+                    android:textSize="12sp"
+                    android:textColor="#DDDDDD"
+                    android:gravity="center_vertical"
+                    android:paddingStart="8dp"/>
+            </LinearLayout>
+            <View
+                android:layout_width="40dp"
+                android:layout_height="40dp"
+                android:layout_gravity="center_vertical"
+                android:layout_marginEnd="8dp"
+                android:background="#FF9800"/>
+        </LinearLayout>
+
+        <!-- Item 5 -->
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="60dp"
+            android:orientation="horizontal"
+            android:background="#D32F2F">
+            <View
+                android:layout_width="60dp"
+                android:layout_height="match_parent"
+                android:background="#8B4513"/>
+            <LinearLayout
+                android:layout_width="0dp"
+                android:layout_height="match_parent"
+                android:layout_weight="1"
+                android:orientation="vertical"
+                android:background="#C2185B">
+                <TextView
+                    android:layout_width="match_parent"
+                    android:layout_height="30dp"
+                    android:text="Item 5"
+                    android:textColor="#FFFFFF"
+                    android:gravity="center_vertical"
+                    android:paddingStart="8dp"
+                    android:background="#E91E63"/>
+                <TextView
+                    android:layout_width="match_parent"
+                    android:layout_height="30dp"
+                    android:text="Description for Item 5"
+                    android:textSize="12sp"
+                    android:textColor="#DDDDDD"
+                    android:gravity="center_vertical"
+                    android:paddingStart="8dp"/>
+            </LinearLayout>
+            <View
+                android:layout_width="40dp"
+                android:layout_height="40dp"
+                android:layout_gravity="center_vertical"
+                android:layout_marginEnd="8dp"
+                android:background="#FF9800"/>
+        </LinearLayout>
+
+        <!-- Item 6-10: Copy tương tự Item 5, chỉ đổi số -->
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="60dp"
+            android:orientation="horizontal"
+            android:background="#D32F2F">
+            <View
+                android:layout_width="60dp"
+                android:layout_height="match_parent"
+                android:background="#8B4513"/>
+            <LinearLayout
+                android:layout_width="0dp"
+                android:layout_height="match_parent"
+                android:layout_weight="1"
+                android:orientation="vertical"
+                android:background="#C2185B">
+                <TextView
+                    android:layout_width="match_parent"
+                    android:layout_height="30dp"
+                    android:text="Item 6"
+                    android:textColor="#FFFFFF"
+                    android:gravity="center_vertical"
+                    android:paddingStart="8dp"
+                    android:background="#E91E63"/>
+                <TextView
+                    android:layout_width="match_parent"
+                    android:layout_height="30dp"
+                    android:text="Description for Item 6"
+                    android:textSize="12sp"
+                    android:textColor="#DDDDDD"
+                    android:gravity="center_vertical"
+                    android:paddingStart="8dp"/>
+            </LinearLayout>
+            <View
+                android:layout_width="40dp"
+                android:layout_height="40dp"
+                android:layout_gravity="center_vertical"
+                android:layout_marginEnd="8dp"
+                android:background="#FF9800"/>
+        </LinearLayout>
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="60dp"
+            android:orientation="horizontal"
+            android:background="#D32F2F">
+            <View
+                android:layout_width="60dp"
+                android:layout_height="match_parent"
+                android:background="#8B4513"/>
+            <LinearLayout
+                android:layout_width="0dp"
+                android:layout_height="match_parent"
+                android:layout_weight="1"
+                android:orientation="vertical"
+                android:background="#C2185B">
+                <TextView
+                    android:layout_width="match_parent"
+                    android:layout_height="30dp"
+                    android:text="Item 7"
+                    android:textColor="#FFFFFF"
+                    android:gravity="center_vertical"
+                    android:paddingStart="8dp"
+                    android:background="#E91E63"/>
+                <TextView
+                    android:layout_width="match_parent"
+                    android:layout_height="30dp"
+                    android:text="Description for Item 7"
+                    android:textSize="12sp"
+                    android:textColor="#DDDDDD"
+                    android:gravity="center_vertical"
+                    android:paddingStart="8dp"/>
+            </LinearLayout>
+            <View
+                android:layout_width="40dp"
+                android:layout_height="40dp"
+                android:layout_gravity="center_vertical"
+                android:layout_marginEnd="8dp"
+                android:background="#FF9800"/>
+        </LinearLayout>
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="60dp"
+            android:orientation="horizontal"
+            android:background="#D32F2F">
+            <View
+                android:layout_width="60dp"
+                android:layout_height="match_parent"
+                android:background="#8B4513"/>
+            <LinearLayout
+                android:layout_width="0dp"
+                android:layout_height="match_parent"
+                android:layout_weight="1"
+                android:orientation="vertical"
+                android:background="#C2185B">
+                <TextView
+                    android:layout_width="match_parent"
+                    android:layout_height="30dp"
+                    android:text="Item 8"
+                    android:textColor="#FFFFFF"
+                    android:gravity="center_vertical"
+                    android:paddingStart="8dp"
+                    android:background="#E91E63"/>
+                <TextView
+                    android:layout_width="match_parent"
+                    android:layout_height="30dp"
+                    android:text="Description for Item 8"
+                    android:textSize="12sp"
+                    android:textColor="#DDDDDD"
+                    android:gravity="center_vertical"
+                    android:paddingStart="8dp"/>
+            </LinearLayout>
+            <View
+                android:layout_width="40dp"
+                android:layout_height="40dp"
+                android:layout_gravity="center_vertical"
+                android:layout_marginEnd="8dp"
+                android:background="#FF9800"/>
+        </LinearLayout>
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="60dp"
+            android:orientation="horizontal"
+            android:background="#D32F2F">
+            <View
+                android:layout_width="60dp"
+                android:layout_height="match_parent"
+                android:background="#8B4513"/>
+            <LinearLayout
+                android:layout_width="0dp"
+                android:layout_height="match_parent"
+                android:layout_weight="1"
+                android:orientation="vertical"
+                android:background="#C2185B">
+                <TextView
+                    android:layout_width="match_parent"
+                    android:layout_height="30dp"
+                    android:text="Item 9"
+                    android:textColor="#FFFFFF"
+                    android:gravity="center_vertical"
+                    android:paddingStart="8dp"
+                    android:background="#E91E63"/>
+                <TextView
+                    android:layout_width="match_parent"
+                    android:layout_height="30dp"
+                    android:text="Description for Item 9"
+                    android:textSize="12sp"
+                    android:textColor="#DDDDDD"
+                    android:gravity="center_vertical"
+                    android:paddingStart="8dp"/>
+            </LinearLayout>
+            <View
+                android:layout_width="40dp"
+                android:layout_height="40dp"
+                android:layout_gravity="center_vertical"
+                android:layout_marginEnd="8dp"
+                android:background="#FF9800"/>
+        </LinearLayout>
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="60dp"
+            android:orientation="horizontal"
+            android:background="#D32F2F">
+            <View
+                android:layout_width="60dp"
+                android:layout_height="match_parent"
+                android:background="#8B4513"/>
+            <LinearLayout
+                android:layout_width="0dp"
+                android:layout_height="match_parent"
+                android:layout_weight="1"
+                android:orientation="vertical"
+                android:background="#C2185B">
+                <TextView
+                    android:layout_width="match_parent"
+                    android:layout_height="30dp"
+                    android:text="Item 10"
+                    android:textColor="#FFFFFF"
+                    android:gravity="center_vertical"
+                    android:paddingStart="8dp"
+                    android:background="#E91E63"/>
+                <TextView
+                    android:layout_width="match_parent"
+                    android:layout_height="30dp"
+                    android:text="Description for Item 10"
+                    android:textSize="12sp"
+                    android:textColor="#DDDDDD"
+                    android:gravity="center_vertical"
+                    android:paddingStart="8dp"/>
+            </LinearLayout>
+            <View
+                android:layout_width="40dp"
+                android:layout_height="40dp"
+                android:layout_gravity="center_vertical"
+                android:layout_marginEnd="8dp"
+                android:background="#FF9800"/>
+        </LinearLayout>
+
+    </LinearLayout>
+</ScrollView>

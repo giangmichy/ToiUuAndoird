@@ -1,0 +1,162 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="#FAFAFA">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:padding="8dp">
+
+        <!-- Title -->
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="✅ GOOD LAYOUT"
+            android:textSize="18sp"
+            android:textStyle="bold"
+            android:textColor="#2E7D32"
+            android:background="#E8F5E9"
+            android:padding="12dp"
+            android:layout_marginBottom="8dp"/>
+
+        <!-- Item 1 - ConstraintLayout phẳng -->
+        <androidx.constraintlayout.widget.ConstraintLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:background="#E3F2FD"
+            android:padding="12dp"
+            android:layout_marginBottom="4dp">
+
+            <TextView
+                android:id="@+id/tv1Title"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:text="User Profile"
+                android:textStyle="bold"
+                android:textColor="#1565C0"
+                app:layout_constraintTop_toTopOf="parent"
+                app:layout_constraintStart_toStartOf="parent"
+                app:layout_constraintEnd_toStartOf="@id/tv1Status"/>
+
+            <TextView
+                android:id="@+id/tv1Subtitle"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:text="John Doe"
+                android:textSize="12sp"
+                android:textColor="#424242"
+                app:layout_constraintTop_toBottomOf="@id/tv1Title"
+                app:layout_constraintStart_toStartOf="parent"
+                app:layout_constraintEnd_toStartOf="@id/tv1Status"/>
+
+            <TextView
+                android:id="@+id/tv1Status"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Status"
+                android:textSize="10sp"
+                android:textColor="#1565C0"
+                app:layout_constraintTop_toTopOf="parent"
+                app:layout_constraintEnd_toEndOf="parent"/>
+        </androidx.constraintlayout.widget.ConstraintLayout>
+
+        <!-- Item 2 -->
+        <androidx.constraintlayout.widget.ConstraintLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:background="#F3E5F5"
+            android:padding="12dp"
+            android:layout_marginBottom="4dp">
+
+            <TextView
+                android:id="@+id/tv2Title"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:text="Settings"
+                android:textStyle="bold"
+                android:textColor="#6A1B9A"
+                app:layout_constraintTop_toTopOf="parent"
+                app:layout_constraintStart_toStartOf="parent"
+                app:layout_constraintEnd_toStartOf="@id/tv2Edit"/>
+
+            <TextView
+                android:id="@+id/tv2Subtitle"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:text="Preferences"
+                android:textSize="12sp"
+                android:textColor="#424242"
+                app:layout_constraintTop_toBottomOf="@id/tv2Title"
+                app:layout_constraintStart_toStartOf="parent"
+                app:layout_constraintEnd_toStartOf="@id/tv2Edit"/>
+
+            <TextView
+                android:id="@+id/tv2Edit"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Edit"
+                android:textSize="10sp"
+                android:textColor="#6A1B9A"
+                app:layout_constraintTop_toTopOf="parent"
+                app:layout_constraintEnd_toEndOf="parent"/>
+        </androidx.constraintlayout.widget.ConstraintLayout>
+
+        <!-- Item 3 -->
+        <androidx.constraintlayout.widget.ConstraintLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:background="#E8F5E9"
+            android:padding="12dp"
+            android:layout_marginBottom="4dp">
+
+            <TextView
+                android:id="@+id/tv3Title"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:text="Notifications"
+                android:textStyle="bold"
+                android:textColor="#2E7D32"
+                app:layout_constraintTop_toTopOf="parent"
+                app:layout_constraintStart_toStartOf="parent"
+                app:layout_constraintEnd_toStartOf="@id/tv3View"/>
+
+            <TextView
+                android:id="@+id/tv3Subtitle"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:text="3 new messages"
+                android:textSize="12sp"
+                android:textColor="#424242"
+                app:layout_constraintTop_toBottomOf="@id/tv3Title"
+                app:layout_constraintStart_toStartOf="parent"
+                app:layout_constraintEnd_toStartOf="@id/tv3View"/>
+
+            <TextView
+                android:id="@+id/tv3View"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="View"
+                android:textSize="10sp"
+                android:textColor="#2E7D32"
+                app:layout_constraintTop_toTopOf="parent"
+                app:layout_constraintEnd_toEndOf="parent"/>
+        </androidx.constraintlayout.widget.ConstraintLayout>
+
+        <!-- Note -->
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="✅ Layout phẳng, không lồng nhau\n📐 Cấu trúc đơn giản, dễ bảo trì\n⚡ Thời gian render nhanh"
+            android:textSize="12sp"
+            android:padding="12dp"
+            android:background="#E8F5E9"
+            android:textColor="#2E7D32"
+            android:layout_marginTop="8dp"/>
+
+    </LinearLayout>
+</ScrollView>
